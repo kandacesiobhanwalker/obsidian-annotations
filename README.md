@@ -5,13 +5,15 @@
 
 **A sleek sidebar panel for the current note's highlights and comments.**
 
+A native sidebar containing only highlights and comments from the current Markdown note.
+
 ![badge](https://shieldcn.dev/badge/release-v0.0.8.svg?split=true&color=0088ff&labelColor=8e8e93&valueColor=f2f2f7&labelTextColor=48484a) [![badge](https://shieldcn.dev/badge/obsidian-≤1.5.0.svg?split=true&logo=obsidian&logoColor=8b5cf6&color=8b5cf6&labelColor=8e8e93&valueColor=f2f2f7&labelTextColor=48484a)](https://obsidian.md) [![badge](https://shieldcn.dev/github/kandacesiobhanwalker/obsidian-annotations/license.svg?split=true&color=0088ff&labelColor=8e8e93&valueColor=f2f2f7&labelTextColor=48484a)](https://github.com/kandacesiobhanwalker/obsidian-annotations) 
 
 </div>
 
 ---
 
-A native sidebar containing only highlights and comments from the current Markdown note. Open it using the highlighter ribbon icon or the command “Annotations: Open annotations”.
+Open the Annotations sidebar using the highlighter ribbon icon or the command “Annotations: Open annotations”.
 
 Supports ==Markdown highlights==, coloured HTML mark elements, %%Obsidian comments%% and HTML comments. Comments separated from the preceding highlight by whitespace are grouped with it. Standalone comments appear separately. Click an entry or press Enter/Space while focused to jump to its position. Reading view switches to editing view when jumping. Updates follow note switches and edits.
 
