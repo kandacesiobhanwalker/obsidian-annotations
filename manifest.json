@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-annotations",
+  "name": "Annotations",
+  "version": "0.0.8",
+  "minAppVersion": "1.5.0",
+  "description": "Highlights and comments in Obsidian's native sidebar.",
+  "author": "Kandace",
+  "authorUrl": "https://github.com/kandacesiobhanwalker/obsidian-annotations"
+  "isDesktopOnly": false
+}
